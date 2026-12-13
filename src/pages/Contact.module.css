@@ -1,0 +1,26 @@
+.contact h1 { max-width: none; }
+.layout {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 0.9rem;
+  align-items: start;
+}
+.aside {
+  background: var(--ink);
+  color: #f8f1e8;
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 1.3rem;
+  min-height: 280px;
+  position: sticky;
+  top: 8.2rem;
+}
+.aside h2 { color: #fff8f1; font-size: 2rem; }
+.aside p { color: #eadfce; }
+.note { margin-top: 1.4rem; font-size: 0.92rem; }
+.error { color: #c4230d; margin: 0; }
+.form { margin-top: 0; border-radius: var(--radius-lg); padding: 1.2rem; }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+  .aside { position: static; min-height: 0; }
+}

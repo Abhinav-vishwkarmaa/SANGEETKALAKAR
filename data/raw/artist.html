@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<!--<title>		Artist Repository | SNA
+			</title>-->
+	<title> Artist | Official website of Sangeet Natak Akademi, Ministry of Culture, Government of India </title>
+	<meta name="description" content=" Sangeet Natak Akademi is creating a repository of artists/scholars/critics/writers/art historians etc. of performing arts for updating its database. If you are an artist/performer please upload the details as below*. ">
+	<meta name="keywords" content="Sangeet Natak Akademi, national academy of music, national academy of dance and drama, India's national academy">
+
+	<!-- viewport meta -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="csrf-token" id="csrf" content="AOzhuBYGqz3EyLK1xEXnqXGIhtaLZgEiBOSsz2wI">
+
+	<!-- styles -->
+	<!-- helpers -->
+
+	<link rel="icon" type="image/png" sizes="16x16" href="https://sangeetnatak.gov.in/public/favicon.jpeg">
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/bootstrap/css/bootstrap.min.css">
+
+	<!-- fontawesome css -->
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/font-awesome/css/font-awesome.min.css">
+	<!-- strock gap icons -->
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/Stroke-Gap-Icons-Webfont/style.css">
+	<!-- revolution slider css -->
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/css/settings.css">
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/css/layers.css">
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/css/navigation.css">
+	<!-- flaticon css -->
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/flaticon/flaticon.css">
+
+	<!-- jQuery ui css -->
+	<link href="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/jquery-ui-1.11.4/jquery-ui.css" rel="stylesheet">
+
+	<!-- owl carousel css -->
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/owl.carousel-2/assets/owl.carousel.css">
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/owl.carousel-2/assets/owl.theme.default.min.css">
+	<!-- animate css -->
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/animate.min.css">
+	<!-- hover css -->
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/hover.css">
+	<!-- fancybox -->
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/fancyapps-fancyBox/source/jquery.fancybox.css">
+
+	<!-- master stylesheet -->
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/css/style.css">
+	<!-- responsive stylesheet -->
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/css/responsive.css">
+
+	<!-- color skin -->
+	<link rel="stylesheet" href="https://sangeetnatak.gov.in/public/assets/front/assets/css/color-skin/one.css">
+
+	<style>
+		.active-header{
+background-color: #000 !important;
+color: #fff !important;
+}
+	</style>
+	
+</head>
+
+
+
+<body id="content">
+	<script>
+		const getUrl = window.location;
+		const baseurl1 = getUrl.origin + '/' + getUrl.pathname.split('/')[1];
+		const baseurl = baseurl1;
+		$(document).ready(function() {  
+
+});
+	</script>
+
+
+	<!--<marquee width="100%" direction="left" height="20px" style="color:#561304; font-size:14px;">The website is under maintenance</marquee>-->
+	<section class="top-bar">
+
+		<div class="clearfix">
+
+
+			<div class="right-info pull-right" id="menu-list">
+				<ul class="list-inline">
+
+					<li><a href="https://sangeetnatak.gov.in/screen-reader-access"><img src="https://sangeetnatak.gov.in/public/assets/front/assets/images/2.png" alt="Screen Reader" title="Screen Reader"></a></li>
+					<li><a href="#main" onclick="scrollToSection('#main'); return false;"><img src="https://sangeetnatak.gov.in/public/assets/front/assets/images/1.png" title="Skip to Main Content" alt="Skip to Main Content"></a></li>
+
+					<li alt="Default Theme" title="Default Theme">
+						<button type="button" class="whitebox theme-btn light">A</button>
+					</li>
+					<li alt="High Contrast Theme" title="High Contrast Theme">
+						<button type="button" class="blackbox theme-btn dark">A</button>
+					</li>
+
+					<li class="show-button">
+						<a href="##">
+							<img src="https://sangeetnatak.gov.in/public/assets/front/assets/images/3.png" title="Screen Text Size">
+						</a>
+						<ul class="increase-button buttons">
+							<li alt="Increase Font Size" title="Increase Font Size"><button type="button" class="btn buton-edit" id="increasetext"> A+</button></li>
+							<li alt="Decrease Font Size" title="Decrease Font Size"><button type="button" class="btn buton-edit" id="decreasetext"> A -</button></li>
+							<li alt="Default Font Size" title="Default Font Size"><button type="button" class="btn buton-edit" id="resettext"> A </button></li>
+						</ul>
+					</li> 
+					<li class="show-button"><a href="javascript:void(0)"><img title="messages.SocialMedia" src="https://sangeetnatak.gov.in/public/assets/front/assets/images/4.png"></a>
+						<ul class="increase-button inc-edit">
+							<li><a class="external-link" target="_blank" href="https://twitter.com/sangeetnatak"><img src="https://sangeetnatak.gov.in/public/assets/front/assets/images/twiter.png" alt="Twitter" title="Twitter"></a></li>
+							<li><a class="external-link" target="_blank" href="https://www.youtube.com/c/sangeetnatak"><img src="https://sangeetnatak.gov.in/public/assets/front/assets/images/youtube.png" alt="YouTube" title="YouTube"></a></li>
+							<li><a class="external-link" target="_blank" href="https://www.facebook.com/sangeetnatak"><img src="https://sangeetnatak.gov.in/public/assets/front/assets/images/fb.jpeg" alt="Facebook" title="Facebook"></a></li>
+							<li><a class="external-link" target="_blank" href="https://instagram.com/sangeetnatakakademi"><img src="https://sangeetnatak.gov.in/public/assets/front/assets/images/instagram.png" alt="Instagram" title="Instagram"></a></li>
+
+						</ul>
+					</li>
+					<li class="search-hover">
+						<a href="#"><img src="https://sangeetnatak.gov.in/public/assets/front/assets/images/5.png" title="Search Anything" alt="Search Anything"></a>
+						<ul class="search-anything">
+							<li>
+								<form action="https://sangeetnatak.gov.in/search-anything" method="Post">
+									<input type="hidden" name="_token" value="AOzhuBYGqz3EyLK1xEXnqXGIhtaLZgEiBOSsz2wI">									<input type="text" name="param" placeholder="Search for anything" autocomplete="off">
+									<button type="submit"><i class="icon icon-Search"></i></button>
+								</form>
+							</li>
+						</ul>
+					</li>
+					<select id="language" class="select-language">
+						<option value="en" selected >English</option>
+						<option value="hn" >हिंदी</option>
+					</select>
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<div id="header-area" class="header_area">
+		<div class=" ">
+			<div class="">
+				<div class="row header-space">
+					<nav role="navigation" class="navbar navbar-default mainmenu">
+						<!-- Brand and toggle get grouped for better mobile display -->
+						<div class="navbar-header main-header" style="background-color:#fff">
+							<div class="logo-image">
+								<a href="https://sangeetnatak.gov.in" style="float:left" class="left-logo-image">
+									<img alt="Image of Official website of Sangeet Natak Akademi, Ministry of Culture, Government of India" title="Official website of Sangeet Natak Akademi, Ministry of Culture, Government of India" src="https://sangeetnatak.gov.in/public/assets/front/assets/images/Logo-1.png" >
+								</a>
+								<div class="right-image" style="float: right">
+									<a href="https://amritmahotsav.nic.in/" target="_blank" class="seventy-image external-link">
+										<img alt="Image of 𝑨𝒛𝒂𝒅𝒊 𝑲𝒂 𝑨𝒎𝒓𝒊𝒕 𝑴𝒂𝒉𝒐𝒕𝒔𝒂𝒗 " title="𝑨𝒛𝒂𝒅𝒊 𝑲𝒂 𝑨𝒎𝒓𝒊𝒕 𝑴𝒂𝒉𝒐𝒕𝒔𝒂𝒗" src="https://sangeetnatak.gov.in/public/assets/front/assets/images/logo-6.png" style="border: none;">
+									</a>
+									<a href="https://www.indiaculture.nic.in/" target="_blank" class="seventyone-image external-link">
+										<img alt="Image of Ministry of Culture, Government of India@else संस्कृति मंत्रालय, भारत सरकार चित्र " title="Ministry of Culture, Government of India " src="https://sangeetnatak.gov.in/public/assets/front/assets/images/Logo-2.png" style="border: none;">
+									</a>
+								</div>
+							</div>
+							<button type="button" data-target="#navbarCollapse" data-toggle="collapse" class="navbar-toggle">
+								<span class="sr-only">Toggle navigation</span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+							</button>
+						</div>
+
+						<!-- Collection of nav links and other content for toggling -->
+						<div id="navbarCollapse" class="collapse navbar-collapse right-header">
+							<ul id="fresponsive" class="nav navbar-nav dropdown inside-header">
+								<li><a href="https://sangeetnatak.gov.in" title="Home"><i class="fa fa-home" style="font-size:19px;"></i> <span class="sr-only">Home</span></a></li>
+								<li class="dropdown dropdown-parent">
+									<a title="About Sangeet Natak Akademi" href="https://sangeetnatak.gov.in/about-us">About Us</a><span class="caret dropdown-toggle" data-toggle="dropdown"></span>
+									<ul class="dropdown-menu">
+										<li><a title="Aims &amp; Objectives" href="https://sangeetnatak.gov.in/aims-objetives">Aims &amp; Objectives</a></li>
+										<li><a title="Constitution" href="https://sangeetnatak.gov.in/constitution">Constitution</a></li>
+										<li><a title="Who is Who" href="https://sangeetnatak.gov.in/who-is-who">Who is Who</a></li>
+										<li><a title="Artist Repository" href="https://sangeetnatak.gov.in/artist">Artist Repository</a></li>
+									</ul>
+								</li>
+								<li class="dropdown dropdown-parent">
+									<a title="Awards &amp; Honours" href="https://sangeetnatak.gov.in/award-honours">Awards &amp; Honours</a><span class="caret dropdown-toggle" data-toggle="dropdown"></span>
+									<ul class="dropdown-menu">
+										<li>
+										<a title="Sangeet Natak Akademi Fellowship &amp; Awards" href="https://sangeetnatak.gov.in/award-honours/nomination">Sangeet Natak Akademi Fellowship &amp; Awards</a>										</li>
+										<li>
+											<a title="Sangeet Natak Akademi Fellowship &amp; Awards" href="https://sangeetnatak.gov.in/award-honours/ratna-awards">Sangeet Natak Akademi Fellowship &amp; Awards</a>
+										</li>
+										<li>
+											<a title="Guidelines For Sangeet Natak Akademi Fellowship &amp; Awards" href="https://sangeetnatak.gov.in/award-honours/ratna-awards-guidelines">Guidelines For SNA Fellowship &amp; Awards</a>
+										</li>
+										<li>
+											<a title="Ustad Bismillah Khan Yuva Puruskar" href="https://sangeetnatak.gov.in/award-honours/yuva-puruskar">Ustad Bismillah Khan Yuva Puruskar</a>
+									    </li>
+										<li>
+										<a title="Ustad Bismillah Khan Yuva Puruskar Guildelines" href="https://sangeetnatak.gov.in/award-honours/yuva-puruskar-guidelines">Ustad Bismillah Khan Yuva Puruskar Guildelines</a></li>
+										<li>
+										 <a title="Sangeet Natak Akademi Awardess" href="https://sangeetnatak.gov.in/award-honours/awardees">Sangeet Natak Akademi Awardess</a>
+										</li>
+									</ul>
+								</li>
+								<li class="dropdown dropdown-parent">
+									<a title="Sections" href="javascript:void(0);">Sections</a>
+									<span class="caret dropdown-toggle" data-toggle="dropdown"></span>
+									<!--<li><a href="https://sangeetnatak.gov.in/sections">Sections</a><span class="caret dropdown-toggle"  data-toggle="dropdown"></span>-->
+									<ul class="dropdown-menu">
+										<li><a title="Music" href="https://sangeetnatak.gov.in/sections/music">Music</a></li>
+										<li>
+											<a title="Dance" href="https://sangeetnatak.gov.in/sections/dance">Dance</a>
+										</li>
+										<li>
+											<a title="Drama" href="https://sangeetnatak.gov.in/sections/drama">Drama</a>
+										</li>
+										<li><a title="Puppetry" href="https://sangeetnatak.gov.in/sections/puppetry">Puppetry</a></li>
+										<li><a title="Folk and Tribal" href="https://sangeetnatak.gov.in/sections/folk-and-tribal">Folk and Tribal</a></li>
+										<li><a title="Documentation" href="https://sangeetnatak.gov.in/sections/documentation">Documentation</a></li>
+										<li><a title="Rajbhasha" href="https://sangeetnatak.gov.in/sections/rajbhasha">Rajbhasha</a></li>
+										<li><a title="Intangible Cultural Heritage of India" href="https://sangeetnatak.gov.in/sections/ICH">Intangible Cultural Heritage of India</a></li>
+									</ul>
+
+								</li>
+								<li class="dropdown dropdown-parent">
+									<a title="Constituent Units &amp; Centres" href="https://sangeetnatak.gov.in/constituent-units-akademi">Constituent Units &amp; Centres</a><span class="caret dropdown-toggle" data-toggle="dropdown"></span>
+									<ul class="dropdown-menu">
+										<li class="dropdown-child">
+											<a title="Constituent Units" href="https://sangeetnatak.gov.in/constituent-units-akademi">Constituent Units</a>
+											<ul class="dropdown-menu">
+												<li>
+													<a title="Jawaharlal Nehru Manipur Dance Academy" href="https://sangeetnatak.gov.in/constituent-units-akademi/JNMDA">Jawaharlal Nehru Manipur Dance Academy </a></li>
+												<li><a title="Kathak Kendra" href="https://sangeetnatak.gov.in/constituent-units-akademi/kathak-kendra">Kathak Kendra</a></li>
+												<li><a  title="Rabindra Rangshala" href="https://sangeetnatak.gov.in/constituent-units-akademi/rabindra-rangshala">Rabindra Rangshala</a></li>
+
+											</ul>
+										</li>
+										<li class="dropdown-child">
+											<a title="Centres" href="https://sangeetnatak.gov.in/centres-of-the-akademi">Centres</a>
+											<ul class="dropdown-menu">
+												<li><a title="Sattriya Kendra" href="https://sangeetnatak.gov.in/centres-of-the-akademi/sattriya-kendra">Sattriya Kendra </a></li>
+												<li><a title="Kutiyattam Kendra" href="https://sangeetnatak.gov.in/centres-of-the-akademi/kutiyattam-kendra">Kutiyattam Kendra</a></li>
+												<li><a title="Chhau Kendra" href="https://sangeetnatak.gov.in/centres-of-the-akademi/chhau-kendra">Chhau Kendra </a></li>
+												<li><a title="North-East Centre" href="https://sangeetnatak.gov.in/centres-of-the-akademi/north-east-centre-guwahati">North-East Centre </a></li>
+												<li><a title="Documentation Centre" href="https://sangeetnatak.gov.in/centres-of-the-akademi/documentation-centre">Documentation Centre</a></li>
+											</ul>
+										</li>
+										<li><a title="Interpretation Centres" href="https://sangeetnatak.gov.in/interpretation-centres-akademi">Interpretation Centres</a></li>
+									</ul>
+								</li>
+
+								<li><a title="Events &amp; Programmes" href="https://sangeetnatak.gov.in/events-programmes">Events &amp; Programmes</a></li>
+
+								<li class="dropdown dropdown-parent">
+									<a title="Publications" href="https://sangeetnatak.gov.in/publications">Publications</a><span class="caret dropdown-toggle" data-toggle="dropdown"></span>
+									<ul class="dropdown-menu">
+										<li><a title="Books" href="https://sangeetnatak.gov.in/publications/books">Books</a></li>
+										<li><a title="Compact Disk &amp; Digital Versatile Disk" href="https://sangeetnatak.gov.in/publications/cd-dvd">Compact Disk &amp; Digital Versatile Disk</a></li>
+										<li><a title="Journals" href="https://sangeetnatak.gov.in/publications/journals">Journals</a></li>
+										<li><a title="Bulletin" href="https://sangeetnatak.gov.in/publications/bulletin">Bulletin</a></li>
+										<li><a title="Annual Report" href="https://sangeetnatak.gov.in/publications/annual-report">Annual Report</a></li>
+										<!-- <li><a href="https://sangeetnatak.gov.in/publications/sale-of-publications">Sale of Publications</a></li>
+<li><a href="https://sangeetnatak.gov.in/publications/return-cancelation-policy">Return &amp; Cancelation Policy</a></li>
+ -->
+										<li>
+											<a title="Sale of Publications" href="https://sangeetnatak.gov.in/publications/sale-of-publications">Sale of Publications</a>
+											<ul class="dropdown-menu">
+												<li><a title="Return &amp; Cancelation Policy" href="https://sangeetnatak.gov.in/publications/return-cancelation-policy">Return &amp; Cancelation Policy</a></li>
+											</ul>
+										</li>
+									</ul>
+
+								</li>
+
+
+								<li class="dropdown dropdown-parent">
+									<a title="Services" href="https://sangeetnatak.gov.in/services">Services</a><span class="caret dropdown-toggle" data-toggle="dropdown"></span>
+									<ul class="dropdown-menu">
+										<li><a title="Grants-in-aid" href="https://sangeetnatak.gov.in/grants-institutions">Grants-in-aid </a></li>
+										
+										<li><a title="Museum" href="https://sangeetnatak.gov.in/museum">Museum </a></li>
+										<!-- <li><a href="https://sangeetnatak.gov.in/training-support">Training & Support</a></li> -->
+										<li><a title="Booking of Auditorium" href="https://sangeetnatak.gov.in/booking-of-auditorium">Booking of Auditorium</a></li>
+										<!--<li><a title="Right To Information" href="https://sangeetnatak.gov.in/right-to-information">Right To Information</a></li>-->
+									</ul>
+								</li>
+                                    <li><a title="Library" href="https://sangeetnatak.gov.in/library">Library</a></li>
+								<li class="dropdown dropdown-parent">
+									<a title="Contact" href="javascript:void(0)" class="border-none">Contact</a><span class="caret dropdown-toggle" data-toggle="dropdown"></span>
+									<ul class="dropdown-menu">
+									<li><a title="Contact Us" href="https://sangeetnatak.gov.in/contactdetail">Contact Us</a></li>	
+									<li><a title="Contact Us" href="https://sangeetnatak.gov.in/contact-us">Feedback</a></li>	
+									<li><a title="Contact List" href="https://sangeetnatak.gov.in/department-contacts">Contact List</a></li>
+										<!-- <li><a title="Contact Us" href="https://sangeetnatak.gov.in/contact-us">Contact Us</a></li> -->
+									</ul>
+								</li>
+							</ul>
+						</div>
+					</nav>
+				</div>
+			</div>
+		</div><!-- /.header_bottom -->
+
+	</div><style>
+.input-red:focus{
+    box-shadow: 0 0 0 1px red !important;
+  }
+</style>
+<div class="about-wrapper">
+	 
+	<img alt="Image of Sangeet Natak Akademi" title="Sangeet Natak Akademi" src="https://sangeetnatak.gov.in/public/uploads/16439564063017.jpg">
+	</div>
+<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.3.0/css/datepicker3.css">
+<div class="about-page">
+	<ul class="breadcumb ">
+			<li><a href="https://sangeetnatak.gov.in"><i class="fa fa-home"></i></a></li>
+			<li><a href="https://sangeetnatak.gov.in/about-us">About Us</a></li>
+			<li><span>Artist Repository</span></li>
+	</ul>
+</div>
+
+
+<div class="container aim">
+	<div class="row">
+		<div class="col-lg-3 col-md-3 col-sm-4 bubble">
+	        <div class="rectangle">
+	          <h2>About Us</h2>
+	        </div>
+          <div class="triangle-l"></div>
+	      <div class="listabt">
+	        <ul id="menu-header-menu-1" class="MT20">	
+			     <li class=""><a href="https://sangeetnatak.gov.in/aims-objetives">Aims &amp; Objectives</a></li>
+				<li class=""><a href="https://sangeetnatak.gov.in/constitution">Constitution</a></li>
+				<li class=""><a href="https://sangeetnatak.gov.in/who-is-who">Who is Who</a></li>
+				<li class="active"><a href="https://sangeetnatak.gov.in/artist">Artist Repository</a></li>
+
+	        </ul>      
+	      </div>
+        </div>
+		<div class="col-md-9 col-sm-8 break-cont" style="text-align:justify;">
+			<h3 class="hdng">Artist Repository</h3>
+			<section class="artistformbgimg">
+	<p>Sangeet Natak Akademi is creating a repository of artists/scholars/critics/writers/art historians etc. of performing arts for updating its database. If you are an artist/performer please upload the details as below*.</p>
+	<div class="">		
+		<form  id="artist-form" enctype="multipart/form-data" action="https://sangeetnatak.gov.in/saveArtist" method="post" class="artist-form">
+		<input type="hidden" name="_token" value="AOzhuBYGqz3EyLK1xEXnqXGIhtaLZgEiBOSsz2wI">		<div class="col-sm-12">
+                       	</div>
+
+					<div class="col-md-12">
+						<p><input maxlength="200" type="text" autocomplete="off" placeholder="*Name" id="artist_name" name="artist_name"></p>
+					</div>
+					<!--<div class="col-md-12">
+						<p><input type="text" id="artist_aadhar_num" maxlength="12" autocomplete="off" placeholder="*Aadhaar Number" name="artist_aadhar_num"></p>
+					</div>-->
+
+					<div class="col-md-12">
+						<p><input type="text" id="artist_dob" autocomplete="off" placeholder="*DoB" name="artist_dob"></p>
+					</div>
+					
+					<div class="col-md-12">
+					 <p><input type="text" id="artist_age" maxlength="3" autocomplete="off" placeholder="*Age (in years)" name="artist_age"></p>
+					</div>
+					<div class="col-md-12">
+						<p>
+							<select name="state_name" class="form-control">
+							  <option VALUE="">Select State</option>	
+							  							  <option VALUE='Andaman and Nicobar Islands'>Andaman and Nicobar Islands</option>
+							  							  <option VALUE='Andhra Pradesh'>Andhra Pradesh</option>
+							  							  <option VALUE='Arunachal Pradesh'>Arunachal Pradesh</option>
+							  							  <option VALUE='Assam'>Assam</option>
+							  							  <option VALUE='Bihar'>Bihar</option>
+							  							  <option VALUE='Chandigarh'>Chandigarh</option>
+							  							  <option VALUE='Chhattisgarh'>Chhattisgarh</option>
+							  							  <option VALUE='Dadra and Nagar Haveli'>Dadra and Nagar Haveli</option>
+							  							  <option VALUE='Daman and Diu'>Daman and Diu</option>
+							  							  <option VALUE='Delhi'>Delhi</option>
+							  							  <option VALUE='Goa'>Goa</option>
+							  							  <option VALUE='Gujarat'>Gujarat</option>
+							  							  <option VALUE='Haryana'>Haryana</option>
+							  							  <option VALUE='Himachal Pradesh'>Himachal Pradesh</option>
+							  							  <option VALUE='Jharkhand'>Jharkhand</option>
+							  							  <option VALUE='Karnataka'>Karnataka</option>
+							  							  <option VALUE='Kerala'>Kerala</option>
+							  							  <option VALUE='Lakshadweep'>Lakshadweep</option>
+							  							  <option VALUE='Madhya Pradesh'>Madhya Pradesh</option>
+							  							  <option VALUE='Maharashtra'>Maharashtra</option>
+							  							  <option VALUE='Manipur'>Manipur</option>
+							  							  <option VALUE='Meghalaya'>Meghalaya</option>
+							  							  <option VALUE='Mizoram'>Mizoram</option>
+							  							  <option VALUE='Nagaland'>Nagaland</option>
+							  							  <option VALUE='Odisha'>Odisha</option>
+							  							  <option VALUE='Pondicherry'>Pondicherry</option>
+							  							  <option VALUE='Punjab'>Punjab</option>
+							  							  <option VALUE='Rajasthan'>Rajasthan</option>
+							  							  <option VALUE='Sikkim'>Sikkim</option>
+							  							  <option VALUE='Tamil Nadu'>Tamil Nadu</option>
+							  							  <option VALUE='Telangana'>Telangana</option>
+							  							  <option VALUE='Tripura'>Tripura</option>
+							  							  <option VALUE='Uttar Pradesh'>Uttar Pradesh</option>
+							  							  <option VALUE='Uttarakhand'>Uttarakhand</option>
+							  							  <option VALUE='West Bengal'>West Bengal</option>
+							  							  <option VALUE='Jammu Division (J&amp;K UT)'>Jammu Division (J&amp;K UT)</option>
+							  							  <option VALUE='Kashmir Division (J&amp;K UT)'>Kashmir Division (J&amp;K UT)</option>
+							  							</select>
+						</p>
+					</div>
+
+					<div class="col-md-12">
+						<p> 
+							<select name="purpose" class="form-control"> 
+							  <option VALUE="">Field of Activity</option>	
+							  <option VALUE="Music Related">Music Related</option>
+							  <option VALUE="Dance Related">Dance Related</option>
+							  <option VALUE="Drama Related">Drama Related</option>
+							  <option VALUE="Folk & Tribal Related">Folk &amp; Tribal Related</option>
+							  <option VALUE="Puppetry Related">Puppetry Related</option>
+							</select>
+						</p>
+					</div>
+
+					<div class="col-md-12">
+						<p><input type="text" autocomplete="off" id="artist_art_form" placeholder="*Art Form" name="artist_art_form"></p>
+					</div>
+					
+					<div class="col-md-12">
+						<p><input type="text" maxlength="200" autocomplete="off" placeholder="*Name of Guru" name="artist_guru" id="artist_guru"></p>
+					</div>
+
+					<div class="col-md-12">
+						<p><input type="text" autocomplete="off" placeholder="*Institution/University" id="artist_institution" name="artist_institution"></p>
+					</div>
+
+					<div class="col-md-12">
+						<p><input type="text" maxlength="10" autocomplete="off" placeholder="*Contact Number" id="artist_contact" name="artist_contact"></p>
+					</div>
+					<div class="col-md-12">
+						<p><input type="text" maxlength="10" autocomplete="off" placeholder="Alternate Number" id="artist_alternate_contact" name="artist_alternate_contact"></p>
+					</div>
+
+					<div class="col-md-12">
+						<p><input type="email" autocomplete="off" placeholder="*Email" id="artist_email" name="artist_email"></p>
+					</div>
+					<div class="col-md-12">
+						<p><input type="text" autocomplete="off" placeholder="Online Link of Performances" id="artist_online_link" name="artist_online_link"></p>
+					</div>
+					<div class="col-md-12">
+						<p>
+							<button type="submit" onclick=" return checkValidation()" class="thm-btn" style="background: #561304;">Submit</button>
+						</p>
+					</div>  
+		</form>
+	</div> 
+	<p>*It is just an artist repository and is not to be treated as an empanelment of artists by the Sangeet Natak Akademi. The artists whose names feature in the repository will not necessarily have the right to claim programmes or any other opportunities to perform in the Akademi`s festival.</p>
+</section>
+		</div>
+    </div>
+</div>
+<script src="https://www.sangeetnatak.gov.in/public/assets/front/assets/plugins/jquery/jquery-2.2.4.min.js"></script>
+<script type="text/javascript">
+	$(document).ready(function(){
+    $("#artist_dob").change(function() {
+    var select = $(this).val(); 
+   	var dob = new Date(select);
+    var month_diff = Date.now() - dob.getTime();
+    var age_dt = new Date(month_diff);  
+    var year = age_dt.getUTCFullYear();
+    // var age = Math.abs(year - 1970);
+	console.log('year--'+year);
+    var age = year - 1970;
+	var age =getAge(select);
+    	 
+    if(age<0)
+    {
+    	 alert('Invalid Age please select valid year');
+    	 return false;
+    }
+    else{  
+    	  $("#artist_age").val(age);
+    }
+    // alert(age);
+   
+})
+
+$("#artist_contact,#artist_age,#artist_aadhar_num,#artist_alternate_contact").bind({
+    keydown: function(e) {
+        if (e.shiftKey === true ) {
+            if (e.which == 9) {
+                return true;
+            }
+            return false;
+        }
+        if (e.which > 57) {
+            return false;
+        }
+        if (e.which==32) {
+            return false;
+        }
+        return true;
+    }
+});
+
+});
+
+$('#artist_contact,#artist_alternate_contact').keydown((e) => {
+            var keyCode = (e.keyCode ? e.keyCode : e.which);
+            if (e.currentTarget.value.length == 12 && keyCode !== 8)
+                return false;
+            return e.ctrlKey || e.altKey ||
+                (47 < e.keyCode && e.keyCode < 58 && e.shiftKey == false) ||
+                (95 < e.keyCode && e.keyCode < 106) ||
+                (e.keyCode == 8) || (e.keyCode == 9) ||
+                (e.keyCode > 34 && e.keyCode < 40) ||
+                (e.keyCode == 46)
+        })
+	 
+	$("#artist_name,#artist_guru").keydown((e) => {
+        var keyCode = e.keyCode ? e.keyCode : e.which;
+        if (
+            (!(keyCode >= 65 && keyCode <= 123) &&
+                keyCode != 32 &&
+                keyCode != 0 &&
+                keyCode != 48 &&
+                keyCode != 8 &&
+                keyCode != 9) ||
+            keyCode == 48
+        ) {
+            e.preventDefault();
+        }
+    });
+		       
+function checkValidation(){
+ console.log('email');
+  let errorFlage=[];       
+  let artist_name = document.getElementById('artist_name').value;
+  let artist_aadhar_num = document.getElementById('artist_aadhar_num').value;
+
+  let artist_art_form = document.getElementById('artist_art_form').value;
+  let artist_guru = document.getElementById('artist_guru').value;
+ 
+  let artist_institution = document.getElementById('artist_institution').value;
+  let artist_contact = document.getElementById('artist_contact').value; 
+  let artist_alternate_contact = document.getElementById('artist_alternate_contact').value; 
+  let artist_online_link = document.getElementById('artist_online_link').value; 
+  let artistEmail = document.getElementById('artist_email').value; 
+  var mailformat = /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/;
+  
+      if(artist_name.match(/([A-Za-z0-9])\1{3,}/)||artist_name==''){
+      document.getElementById('artist_name').focus(); 
+      $('#artist_name').addClass('input-red'); 
+	  return false;
+     }else  if(artist_aadhar_num.match(/([A-Za-z0-9])\1{3,}/)||artist_aadhar_num==''){
+      document.getElementById('artist_aadhar_num').focus(); 
+      $('#artist_aadhar_num').addClass('input-red');
+      return false;
+     }else  if(artist_art_form.match(/([A-Za-z0-9])\1{3,}/)||artist_art_form==''){
+      document.getElementById('artist_art_form').focus(); 
+      $('#artist_art_form').addClass('input-red');
+      return false;
+     }else  if(artist_guru.match(/([A-Za-z0-9])\1{3,}/)||artist_guru==''){
+      document.getElementById('artist_guru').focus(); 
+      $('#artist_guru').addClass('input-red');
+      return false;
+     }else  if(artist_institution.match(/([A-Za-z0-9])\1{3,}/)||artist_institution==''){
+      document.getElementById('artist_institution').focus(); 
+      $('#artist_institution').addClass('input-red');
+      return false;
+     }else if(artist_contact.match(/([A-Za-z0-9])\1{3,}/) || !artist_contact.match(/^\d{10}$/)){
+      document.getElementById('artist_contact').focus(); 
+      $('#artist_contact').addClass('input-red'); 
+	  return false;
+     }else if(artist_alternate_contact!==''){
+	 if(artist_alternate_contact.match(/([A-Za-z0-9])\1{3,}/) || !artist_alternate_contact.match(/^\d{10}$/)){
+      document.getElementById('artist_alternate_contact').focus(); 
+      $('#artist_alternate_contact').addClass('input-red'); 
+	  return false;
+      } 
+     }else if(artist_online_link.match(/([A-Za-z0-9])\1{3,}/)||artist_online_link==''){
+      document.getElementById('artist_online_link').focus(); 
+      $('#artist_online_link').addClass('input-red'); 
+	  return false;
+     }else if(!artistEmail.match(mailformat)) {
+        document.getElementById('artist_email').focus(); 
+       $('#artist_email').addClass('input-red'); 
+       console.log('testing1');
+	   return false;
+     } else if(artistEmail.match(/([A-Za-z0-9])\1{3,}/)||artistEmail==''){
+      document.getElementById('artist_email').focus(); 
+      $('#artist_email').addClass('input-red'); 
+      console.log('testing');
+	  return false;
+     } else{
+        console.log('testing');
+        document.getElementById('artist-form').submit();
+     }
+}  
+
+function getAge(dateString) {
+    var today = new Date();
+    var birthDate = new Date(dateString);
+    var age = today.getFullYear() - birthDate.getFullYear();
+    var m = today.getMonth() - birthDate.getMonth();
+    if (m < 0 || (m === 0 && today.getDate() < birthDate.getDate())) {
+        age--;
+    }
+    return age;
+}
+</script> 
+<footer id="footer" class="sec-padding footer-image">
+	<div class="thm-container">
+		<div class="row">
+			<div class="col-md-3 col-sm-4 footer-widget">
+				<div class="about-widget ">
+					<a href="https://sangeetnatak.gov.in" class="footer-logo"><img src="https://sangeetnatak.gov.in/public/assets/front/assets/images/footer-logo.png" alt="sangeet natak akademi"/></a>
+					<!-- <p>FOLLOW US</p> -->	
+					<ul class="social">
+						<li><a href="https://facebook.com/sangeetnatak" target="
+							_blank"><img src="https://sangeetnatak.gov.in/public/assets/front/assets/images/fb.jpeg" alt="sangeet natak akademi"/></a></li>
+						<li><a href="https://instagram.com/sangeetnatakakademi" target="_blank"><img src="https://sangeetnatak.gov.in/public/assets/front/assets/images/instagram.png" alt="sangeet natak akademi"/></a></li>
+						<li><a href="https://youtube.com/c/sangeetnatak" target="_blank"><img src="https://sangeetnatak.gov.in/public/assets/front/assets/images/youtube.png" alt="sangeet natak akademi"/></a></li>
+						<li><a href="https://twitter.com/sangeetnatak" target="_blank"><img src="https://sangeetnatak.gov.in/public/assets/front/assets/images/twiter.png" alt="sangeet natak akademi"/></a></li>
+						
+					</ul>
+				</div>
+			</div>
+			<div class="col-md-6 col-sm-8 footer-widget foot-edit">
+				<div class="pl-30">
+					<div class="title">
+						<h3><span>Quick Links</span></h3>
+					</div>
+					<div class="link-handler">
+						<ul class="link-list list-one">
+							<li><a href="https://sangeetnatak.gov.in">Home</a></li>
+							<li><a href="https://sangeetnatak.gov.in/about-us">About Us</a></li>
+							
+							<li><a href="https://sangeetnatak.gov.in/media-coverage">Media Coverage</a></li>
+							<li><a href="https://sangeetnatak.gov.in/tenders">Tenders</a></li>
+						
+							
+						</ul>
+						<ul class="link-list list-two">
+								<li><a href="https://sangeetnatak.gov.in/live-webcast">Watch Live</a></li>
+						<!--	<li><a href="https://sangeetnatak.gov.in/services">Our Services</a></li>-->
+							<li><a href="https://sangeetnatak.gov.in/grants-institutions">Grants-in-aid</a></li>
+							<li><a href="https://sangeetnatak.gov.in/right-to-information">Right To Information</a></li>
+								<li><a href="https://sangeetnatak.gov.in/vacancy">Vacancy</a></li>
+						<!--	<li><a href="#">Get Appointment</a></li>-->
+						
+						
+					    </ul>
+					    <ul class="link-list list-three">
+					    	<li><a href="https://sangeetnatak.gov.in/disclaimer">Disclaimer</a></li>
+							<li><a href="https://sangeetnatak.gov.in/privacy-policy">Website Policies</a></li>
+						<li><a href="https://sangeetnatak.gov.in/copyright-policy">Copyright Policy</a></li>
+						<li><a href="https://sangeetnatak.gov.in/terms-of-use">Terms Of Use</a></li>
+						
+						
+							
+						</ul>
+			        </div>
+				</div>
+			</div>
+			
+			<div class="col-md-3 col-sm-12 footer-widget footer-content">
+								<p>Total Visitors: 1001808</p>
+				<p>Latest News: 11-12-2026 19:41:53</p>
+				
+			</div>
+		</div>
+	</div>
+</footer>
+<section class="bottom-bar">
+	<div class="thm-container clearfix">
+		<div class="pull-left">
+			<p>Copyright 2026 ©  Sangeet Natak Akademi. All rights reserved.</p>
+		</div>
+	
+	</div>
+</section>
+
+<button type="button" class="btn  btn-lg" id="btn-back-to-top">
+  <i class="fa fa-arrow-up" style="color: #fff"></i>
+</button>
+
+<!-- <script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/jquery/jquery-1.11.3.min.js"></script> -->
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/jquery/jquery-2.2.4.min.js"></script>
+<!-- <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script> -->
+<!-- bootstrap js -->
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+<!-- jQuery ui js -->
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/jquery-ui-1.11.4/jquery-ui.js"></script>
+<!-- owl carousel js -->
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/owl.carousel-2/owl.carousel.min.js"></script>
+<!-- jQuery appear -->
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/jquery-appear/jquery.appear.js"></script>
+<!-- jQuery countTo -->
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/jquery-countTo/jquery.countTo.js"></script>
+<!-- jQuery validation -->
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/jquery-validation/dist/jquery.validate.min.js"></script>
+<!-- gmap.js helper -->
+
+<!-- gmap.js -->
+
+<!-- mixit up -->
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/jquery.mixitup.min.js"></script>
+
+<!-- revolution slider js -->
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/js/jquery.themepunch.tools.min.js"></script>
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/js/jquery.themepunch.revolution.min.js"></script>
+
+
+<script src=" https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/js/extensions/revolution.extension.actions.min.js"></script>
+
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/js/extensions/revolution.extension.carousel.min.js"></script>
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/js/extensions/revolution.extension.kenburn.min.js"></script>
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/js/extensions/revolution.extension.layeranimation.min.js"></script>
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/js/extensions/revolution.extension.migration.min.js"></script>
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/js/extensions/revolution.extension.navigation.min.js"></script>
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/js/extensions/revolution.extension.parallax.min.js"></script>
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/js/extensions/revolution.extension.slideanims.min.js"></script>
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/revolution/js/extensions/revolution.extension.video.min.js"></script>
+
+<!-- fancy box -->
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/fancyapps-fancyBox/source/jquery.fancybox.pack.js"></script>
+<!-- type script -->
+<script src="https://sangeetnatak.gov.in/public/assets/front/assets/plugins/typed.js-master/dist/typed.min.js"></script>
+
+<!-- theme custom js  -->
+<script src=" https://sangeetnatak.gov.in/public/assets/front/assets/js/main.js"></script>
+
+
+</body>
+
+
+</html>
+<script>
+$(document).ready(function(){
+$('.select-language').on('change',function(){
+var value =  $(this).find(":selected").val();
+$.ajax(
+    {
+      url: 'https://sangeetnatak.gov.in/lang-change/'+value,
+      type: 'GET',
+    success: function (response){
+     location.reload();
+    }
+ });
+
+});
+});
+
+function MhC(data){
+ $("#Nhead").html(data);
+}
+</script>
+
+
+<script>
+		var menu = document.getElementById('header-area');
+		window.onscroll = function() {
+			if (window.pageYOffset > 100) {
+				menu.classList.add("menu-sticky");
+				mybutton.style.display = "block";
+			}
+			else{
+				menu.classList.remove("menu-sticky");
+				 mybutton.style.display = "none";
+			}
+		}
+</script>
+
+
+
+<script type="text/javascript">
+
+let mybutton = document.getElementById("btn-back-to-top");
+
+mybutton.addEventListener("click", backToTop);
+
+ function backToTop() {
+     var body = $("html, body");
+      body.stop().animate({scrollTop:0}, 1000, 'swing', function() { 
+           console.log("Animation has finished");
+      });
+    }
+</script>
+
+
+
+<script type="text/javascript">
+
+	$('#increasetext').click(function() {
+		curSize = parseInt($('#content').css('font-size')) + 2;
+		if (curSize <= 20)
+			$('#content').css('font-size', curSize);
+	});
+
+	$('#resettext').click(function() {
+		if (curSize != 13)
+			$('#content').css('font-size', 13);
+	});
+
+	$('#decreasetext').click(function() {
+		curSize = parseInt($('#content').css('font-size')) - 2;
+		if (curSize >= 8)
+			$('#content').css('font-size', curSize);
+	});
+</script>
+
+
+<script type="text/javascript">
+function imLarge(id){
+var src = id;
+	  $("#imm").html('<img src="'+src+'" style="height:100%;width:100%">');
+}
+
+</script>
+
+
+
+
+<script>
+      /* Set rates + misc */
+var taxRate = 0.00;
+var shippingRate = 0.00;
+var fadeTime = 300;
+
+/* Assign actions */
+$(".product-quantity input").change(function () {
+  console.log('heer');
+  updateQuantity(this);
+});
+
+$(".product-removal button").click(function () {
+  removeItem(this);
+});
+
+/* Recalculate cart */
+function recalculateCart() {
+  var subtotal = 0;
+
+  /* Sum up row totals */
+  $(".product").each(function () {
+    subtotal += parseFloat($(this).children(".product-line-price").text());
+  });
+
+  /* Calculate totals */
+  var tax = subtotal * taxRate;
+  var shipping = subtotal > 0 ? shippingRate : 0;
+  var total = subtotal + tax + shipping;
+
+  /* Update totals display */
+  $(".totals-value").fadeOut(fadeTime, function () {
+    $("#cart-subtotal").html(subtotal.toFixed(2));
+    $("#cart-tax").html(tax.toFixed(2));
+    $("#cart-shipping").html(shipping.toFixed(2));
+    $("#cart-total").html(total.toFixed(2));
+    if (total == 0) {
+      $(".checkout").fadeOut(fadeTime);
+    } else {
+      $(".checkout").fadeIn(fadeTime);
+    }
+    $(".totals-value").fadeIn(fadeTime);
+  });
+}
+
+/* Update quantity */
+function updateQuantity(quantityInput) {
+  /* Calculate line price */
+  var productRow = $(quantityInput).parent().parent();
+  var price = parseFloat(productRow.children(".product-price").text());
+  var quantity = $(quantityInput).val();
+  var linePrice = price * quantity;
+
+  /* Update line price display and recalc cart totals */
+  productRow.children(".product-line-price").each(function () {
+    $(this).fadeOut(fadeTime, function () {
+      $(this).text(linePrice.toFixed(2));
+      recalculateCart();
+      $(this).fadeIn(fadeTime);
+    });
+  });
+}
+
+/* Remove item from cart */
+function removeItem(removeButton) {
+  /* Remove row from DOM and recalc cart total */
+  var productRow = $(removeButton).parent().parent();
+  productRow.slideUp(fadeTime, function () {
+    productRow.remove();
+    recalculateCart();
+  });
+}
+
+    </script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.3.0/js/bootstrap-datepicker.js"></script>
+<script type="text/javascript" >
+	$(document).ready(function() {
+		$('#artist_dob').datepicker({
+    		format: 'dd/mm/yyyy'
+		})
+	})
+	
+</script>
+
+

@@ -1,0 +1,188 @@
+@keyframes sheetIn {
+  0% {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translate3d(112%, 18px, 0) rotate(4deg) scale(0.88);
+  }
+  58% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translate3d(-4%, -4px, 0) rotate(-0.6deg) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+}
+
+@keyframes sheetOut {
+  0% {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    filter: blur(8px);
+    transform: translate3d(48%, 10px, 0) rotate(2deg) scale(0.94);
+  }
+}
+
+@keyframes sheetInMobile {
+  0% {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translate3d(0, 120%, 0) scale(0.94);
+  }
+  62% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translate3d(0, -6px, 0) scale(1.015);
+  }
+  100% {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+}
+
+@keyframes sheetOutMobile {
+  0% {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    filter: blur(6px);
+    transform: translate3d(0, 40%, 0) scale(0.96);
+  }
+}
+
+@keyframes drawBar {
+  from { transform: scaleX(0); opacity: 0.4; }
+  to { transform: scaleX(1); opacity: 1; }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    clip-path: inset(0);
+  }
+}
+
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 22px 48px rgba(74, 42, 24, 0.14); }
+  45% { box-shadow: 0 26px 56px rgba(128, 0, 0, 0.18), 0 0 0 1px rgba(166, 124, 82, 0.18); }
+}
+
+.popup {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 30;
+  width: min(340px, calc(100vw - 1.5rem));
+  max-height: min(70vh, 26rem);
+  overflow: auto;
+  background:
+    linear-gradient(180deg, #fffefb 0%, #fff 42%, #fffdf8 100%);
+  border: 1px solid rgba(128, 0, 0, 0.08);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem 1rem 1rem;
+  box-shadow: 0 22px 48px rgba(74, 42, 24, 0.14);
+  transform-origin: right bottom;
+  will-change: transform, opacity, filter;
+  animation:
+    sheetIn 0.85s cubic-bezier(0.16, 1, 0.3, 1) both,
+    glowPulse 1.4s ease 0.55s 1 both;
+}
+
+.popup::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  background: linear-gradient(90deg, var(--accent), var(--gold), #d4a574);
+  transform-origin: left center;
+  animation: drawBar 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.28s both;
+}
+
+.leaving {
+  animation: sheetOut 0.42s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  pointer-events: none;
+}
+
+.leaving::before,
+.leaving .piece,
+.leaving .close,
+.leaving h2 {
+  animation: none;
+  opacity: 1;
+  transform: none;
+  clip-path: none;
+  filter: none;
+}
+
+.popup h2 {
+  font-size: 1.05rem;
+  padding-right: 1.4rem;
+  animation: reveal 0.62s cubic-bezier(0.16, 1, 0.3, 1) 0.34s both;
+}
+
+.popup p { margin: 0.15rem 0 0.8rem; }
+
+.piece {
+  animation: reveal 0.58s cubic-bezier(0.16, 1, 0.3, 1) 0.22s both;
+}
+
+.meta { animation-delay: 0.44s; }
+.row { animation-delay: 0.54s; }
+
+.close {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.55rem;
+  background: #f3f3ef;
+  color: var(--ink);
+  box-shadow: none;
+  min-height: 0;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border-radius: 50%;
+  animation: reveal 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.4s both;
+}
+.close:hover { background: #e7e7e1; color: var(--ink); }
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+@media (max-width: 640px) {
+  .popup {
+    right: 0.7rem;
+    left: 0.7rem;
+    width: auto;
+    transform-origin: center bottom;
+    animation:
+      sheetInMobile 0.8s cubic-bezier(0.16, 1, 0.3, 1) both,
+      glowPulse 1.4s ease 0.5s 1 both;
+  }
+
+  .leaving {
+    animation: sheetOutMobile 0.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+}

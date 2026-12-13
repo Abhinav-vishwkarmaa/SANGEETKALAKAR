@@ -1,0 +1,36 @@
+.awards h1 { max-width: none; }
+.awards [id] { scroll-margin-top: 5.5rem; }
+.filters {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 0.7rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.1rem 0.8rem;
+}
+.person {
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+  border-radius: 0;
+}
+.person:hover { box-shadow: none; transform: translateY(-6px); }
+.person img,
+.person :global(.photo-fallback) {
+  height: 250px;
+  border-radius: var(--radius);
+  margin-bottom: 0.55rem;
+}
+.person:nth-child(3n) img,
+.person:nth-child(3n) :global(.photo-fallback) {
+  border-radius: var(--radius);
+}
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .grid { grid-template-columns: 1fr; }
+}

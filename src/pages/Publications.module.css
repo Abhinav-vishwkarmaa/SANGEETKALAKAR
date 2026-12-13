@@ -1,0 +1,30 @@
+.publications h1 { max-width: none; }
+.wall {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem 1rem;
+  align-items: end;
+}
+.book {
+  background: transparent;
+  box-shadow: none;
+  padding: 0;
+}
+.book:hover { box-shadow: none; }
+.book img,
+.book :global(.photo-fallback) {
+  height: 260px;
+  border-radius: var(--radius);
+  background: #efe8dc;
+  box-shadow: 10px 12px 0 #e3d9c8;
+}
+.book:nth-child(3n + 2) { transform: translateY(16px); }
+.book:nth-child(3n + 2):hover { transform: translateY(8px); }
+
+@media (max-width: 900px) {
+  .wall { grid-template-columns: 1fr; }
+  .book:nth-child(3n + 2) { transform: none; }
+}
+@media (max-width: 640px) {
+  .wall { grid-template-columns: 1fr; }
+}

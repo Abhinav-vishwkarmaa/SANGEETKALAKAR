@@ -1,0 +1,151 @@
+:root {
+  --ink: #3a2418;
+  --heading: #784b24;
+  --muted: #5c534c;
+  --bg: #faf3e3;
+  --card: #fffdf8;
+  --line: #e6d9c4;
+  --accent: #800000;
+  --accent-hot: #a3432f;
+  --gold: #a67c52;
+  --paper: #f7efe0;
+  --espresso: #2a1814;
+  --ink-soft: #4a3224;
+  --shadow: 0 16px 36px rgba(74, 42, 24, 0.07);
+  --measure: 1160px;
+  --radius: 16px;
+  --radius-sm: 12px;
+  --radius-lg: 22px;
+  --radius-leaf: 22px 0;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; min-height: 100%; max-width: 100%; }
+html { scroll-behavior: smooth; overflow-x: clip; }
+
+body {
+  font-family: Figtree, "Segoe UI", sans-serif;
+  font-size: 16.5px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--muted);
+  background:
+    radial-gradient(980px 480px at 92% -6%, rgba(166, 124, 82, 0.16), transparent 56%),
+    radial-gradient(720px 380px at -6% 10%, rgba(128, 0, 0, 0.05), transparent 50%),
+    var(--bg);
+}
+
+img { max-width: 100%; display: block; }
+
+h1, h2, h3 {
+  font-family: Fraunces, "Bricolage Grotesque", serif;
+  font-weight: 500;
+  font-optical-sizing: auto;
+  letter-spacing: -0.02em;
+  color: var(--heading);
+  margin: 0 0 0.45rem;
+}
+
+h1 { font-size: clamp(2.5rem, 5.6vw, 4.6rem); line-height: 1.08; color: var(--heading); }
+h2 { font-size: clamp(1.75rem, 2.6vw, 2.5rem); line-height: 1.18; }
+h3 { font-size: 1.08rem; line-height: 1.3; letter-spacing: -0.01em; font-weight: 500; }
+p { line-height: 1.65; margin: 0.3rem 0; }
+a { color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+button, .button {
+  border: 0;
+  background: var(--accent);
+  color: #fff8f1;
+  border-radius: var(--radius);
+  padding: 0.62rem 1.15rem;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.45rem;
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+button:hover, .button:hover { transform: translateY(-1px); background: #5c0000; }
+button.alt { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1.5px var(--accent); }
+button.alt:hover { background: var(--accent); color: #fff; }
+button.ghost, .button.ghost {
+  background: transparent;
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1.5px var(--line);
+  font-weight: 550;
+}
+button.ghost:hover, .button.ghost:hover { background: #fff; box-shadow: inset 0 0 0 1.5px var(--accent); color: var(--accent); }
+button:disabled { opacity: 0.4; cursor: default; transform: none; }
+
+input, select, textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+  color: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(128, 0, 0, 0.14);
+}
+label { display: grid; gap: 0.32rem; font-size: 0.9rem; font-weight: 600; color: var(--ink); }
+
+main {
+  width: min(var(--measure), calc(100% - 2rem));
+  margin: 0 auto;
+  flex: 1;
+  padding-bottom: 3rem;
+}
+
+@media (max-width: 640px) {
+  main {
+    width: min(var(--measure), calc(100% - 1.4rem));
+    padding-bottom: 2.2rem;
+  }
+  h1 { font-size: clamp(2.1rem, 10vw, 3.4rem); }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes clip-up {
+  0% { transform: translateY(25%); clip-path: inset(0 0 100% 0); opacity: 0; }
+  100% { transform: translateY(0); clip-path: inset(0); opacity: 1; }
+}
+
+html[lang="hi"] body,
+html[lang="hi"] button,
+html[lang="hi"] .button {
+  font-family: "Noto Sans Devanagari", Figtree, sans-serif;
+  letter-spacing: 0;
+}
+html[lang="hi"] h1,
+html[lang="hi"] h2,
+html[lang="hi"] h3 {
+  font-family: "Noto Sans Devanagari", "Bricolage Grotesque", sans-serif;
+  letter-spacing: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,100 @@
+@keyframes veilIn {
+  from { opacity: 0; backdrop-filter: blur(0); }
+  to { opacity: 1; backdrop-filter: blur(4px); }
+}
+@keyframes veilOut {
+  from { opacity: 1; backdrop-filter: blur(4px); }
+  to { opacity: 0; backdrop-filter: blur(0); }
+}
+@keyframes dialogIn {
+  0% {
+    opacity: 0;
+    filter: blur(8px);
+    transform: translateY(36px) scale(0.9);
+  }
+  62% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(-6px) scale(1.015);
+  }
+  100% {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+}
+@keyframes dialogOut {
+  from {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+  to {
+    opacity: 0;
+    filter: blur(6px);
+    transform: translateY(18px) scale(0.96);
+  }
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(12, 12, 16, 0.58);
+  display: grid;
+  place-items: center;
+  z-index: 40;
+  padding: 1rem;
+  backdrop-filter: blur(4px);
+  animation: veilIn 0.42s ease both;
+}
+.leaving {
+  animation: veilOut 0.36s ease forwards;
+  pointer-events: none;
+}
+.dialog {
+  width: min(520px, 100%);
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 1.3rem;
+  position: relative;
+  box-shadow: 0 28px 60px rgba(42, 24, 20, 0.28);
+  transform-origin: center bottom;
+  will-change: transform, opacity, filter;
+  animation: dialogIn 0.72s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.leaving .dialog {
+  animation: dialogOut 0.34s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+.wide { width: min(760px, 100%); }
+.image {
+  width: auto;
+  max-width: 100%;
+  max-height: 280px;
+  object-fit: contain;
+  background: #f6f1ea;
+  border-radius: var(--radius);
+  margin: 0.6rem 0;
+}
+.close {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.55rem;
+  background: #f3f3ef;
+  color: var(--ink);
+  box-shadow: none;
+  min-height: 0;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border-radius: 50%;
+}
+.close:hover { background: #e7e7e1; color: var(--ink); }
+.list { color: var(--muted); padding-left: 1.1rem; }
+.stack { display: grid; gap: 0.8rem; }
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+  margin-top: 0.8rem;
+}
