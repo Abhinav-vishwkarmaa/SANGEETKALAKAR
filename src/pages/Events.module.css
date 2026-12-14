@@ -44,6 +44,108 @@
   box-shadow: none;
 }
 
+.calendar {
+  margin: 0 0 1.35rem;
+  padding: 0.95rem 1rem 1.05rem;
+  background: #fffdf9;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 10px 24px rgba(74, 42, 24, 0.04);
+}
+.calHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-bottom: 0.85rem;
+}
+.calTitle {
+  margin: 0;
+  color: var(--heading);
+  font-family: Fraunces, "Bricolage Grotesque", serif;
+  font-size: 1.35rem;
+  font-weight: 560;
+  letter-spacing: -0.03em;
+}
+.calNav {
+  display: flex;
+  gap: 0.4rem;
+}
+.calNav button {
+  width: 2.15rem;
+  height: 2.15rem;
+  min-height: 0;
+  padding: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.calNav button:hover { background: #fff; transform: none; }
+.week, .days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.28rem;
+}
+.week {
+  margin-bottom: 0.35rem;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: center;
+}
+.blank { min-height: 2.6rem; }
+.day {
+  position: relative;
+  min-height: 2.6rem;
+  height: auto;
+  padding: 0.2rem 0 0.55rem;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--muted);
+  box-shadow: none;
+  font-weight: 650;
+  cursor: default;
+}
+.day:hover { transform: none; background: transparent; }
+.dayHas {
+  background: #f6eadc;
+  color: var(--ink);
+  cursor: pointer;
+}
+.dayHas:hover { background: #efe0cc; }
+.dayOn,
+.dayOn:hover {
+  background: var(--accent);
+  color: #fff8f1;
+}
+.mark {
+  position: absolute;
+  left: 50%;
+  bottom: 0.32rem;
+  width: 0.32rem;
+  height: 0.32rem;
+  border-radius: 50%;
+  background: var(--accent);
+  transform: translateX(-50%);
+}
+.dayOn .mark { background: #fff8f1; }
+.clear {
+  margin-top: 0.85rem;
+  min-height: 0;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--line);
+  font-size: 0.85rem;
+}
+.clear:hover { background: #fff; transform: none; }
+
+:global(html[lang="hi"]) .week { letter-spacing: 0; text-transform: none; font-size: 0.78rem; }
+
 .feature {
   position: relative;
   overflow: hidden;
