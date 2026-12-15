@@ -8,6 +8,27 @@ import ui from "../styles/ui.module.css";
 import dialog from "../components/Dialog.module.css";
 import styles from "./Gallery.module.css";
 
+function moveImage(event) {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const el = event.currentTarget;
+  const rect = el.getBoundingClientRect();
+  const shift = new DOMMatrix(getComputedStyle(el).transform);
+  const left = rect.left - shift.m41;
+  const top = rect.top - shift.m42;
+  const width = el.offsetWidth;
+  const height = el.offsetHeight;
+  if (!width || !height) return;
+  const x = Math.min(1, Math.max(0, (event.clientX - left) / width));
+  const y = Math.min(1, Math.max(0, (event.clientY - top) / height));
+  el.style.setProperty("--px", x.toFixed(4));
+  el.style.setProperty("--py", y.toFixed(4));
+}
+
+function resetImage(event) {
+  event.currentTarget.style.removeProperty("--px");
+  event.currentTarget.style.removeProperty("--py");
+}
+
 export default function Gallery() {
   const actions = useActions();
   const { t } = useI18n();
@@ -22,7 +43,14 @@ export default function Gallery() {
       </div>
       <div className={styles.grid}>
         {gallery.map((item) => (
-          <button type="button" className={styles.item} key={item.url} onClick={() => setActive(item)}>
+          <button
+            type="button"
+            className={styles.item}
+            key={item.url}
+            onClick={() => setActive(item)}
+            onMouseMove={moveImage}
+            onMouseLeave={resetImage}
+          >
             <Photo src={item.url} alt={t("gallery.photo")} />
           </button>
         ))}
